@@ -34,9 +34,49 @@ Task3/
 ## How to Run
 Compile the Java files:
 ```bash
-javac *.java
-java CampusClubManager
+    javac *.java
+```
+Run the application:
+```bash
+    java CampusClubManager
 ```
 
 ## Learning Outcome
 Gained practical experience in applying OOP principles to build a structured Java application with multiple classes and specialized member roles.
+
+## Sample Output
+
+```text
+===== CAMPUS CLUB MANAGER =====
+
+----------------------------
+Member ID: 101
+Name: Rahul
+Email: rahul@gmail.com
+Role: President
+Responsibility: Leads the club and manages all activities.
+
+----------------------------
+Member ID: 102
+Name: Prince
+Email: prince@gmail.com
+Role: Treasurer
+Responsibility: Manages club funds, budgets, and expenses.
+
+----------------------------
+Member ID: 103
+Name: Aman
+Email: aman@gmail.com
+Role: Volunteer
+Responsibility: Helps organize events and supports club activities.
+
+----------------------------
+Member ID: 104
+Name: Yash
+Email: yash@gmail.com
+Role: Volunteer
+Responsibility: Helps organize events and supports club activities.
+
+===== CLUB SUMMARY =====
+Total Club Members: 4
+```
